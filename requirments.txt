@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+typing
+sqlmodel
+sqlalchemy
